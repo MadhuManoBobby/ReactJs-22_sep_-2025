@@ -12,7 +12,7 @@ function App() {
 
   return (
     <>
-      <h2>Welcome to Vite project</h2>
+      <h2>Welcome to Vite project and Adding the Customer</h2>
       <Provider store={Store}>
       <AddCustomer/>
       <ViewCustomer/>
